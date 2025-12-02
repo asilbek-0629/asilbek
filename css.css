@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 auto;
+    background-color: rgb(255, 255, 255);
+}
+
+.box{
+    background-color: black;
+    position: fixed;
+    height: 200vh;
+    width: 120px;
+}
+
+.jj1>img{
+    width: 120px;
+    height: 134px;
+}
+
+.jj2>i{
+color: #ffffff;
+padding: 12px;
+margin: 12px;
+}
+
+.jj2{
+    color: #ffffff;
+   padding: 30px;   
+}
+
+.jj3>img{
+    width: 1100px;
+
+}
+.jj3{
+    color: #ffffff;
+background-color: black;
+}
+.jj3>h1{
+    font-size: 50px;
+    display: flex;
+    justify-content: start;
+    font-family: "Montserrat", sans-serif;
+    padding: 20px;
+}
+
+.jj3>h3{
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    padding: 5px;
+}
+
+.jj3>h2{
+        font-size: 50px;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    padding: 20px;
+}
+
+.rang{
+    width: 100%;
+    height: 10px;
+    background-color: rgb(236, 236, 236);
+}
+.rang2{
+    width: 85%;
+    height: 10px;
+    background-color:#616161;
+}
+
+.jj3>h4{
+    padding: 20px;
+}
+
+.rang1{
+    width: 100%;
+    height: 10px;
+    background-color: rgb(236, 236, 236);
+}
+.rang3{
+    width: 70%;
+    height: 10px;
+    background-color:#616161;
+}
+
+.rang4{
+    width: 100%;
+    height: 10px;
+    background-color: rgb(236, 236, 236);
+}
+.rang5{
+    width: 60%;
+    height: 10px;
+    background-color:#616161;
+}
+
+.box4{
+   background-color: rgb(255, 255, 255);
+   width: 100%;
+   height: 100px;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+.box4>h2{
+    color: black;
+
+}
+.box4>h4{
+    color: black;
+
+}
+.box4{
+    display: flex;
+    justify-content: space-around;
+}
